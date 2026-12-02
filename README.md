@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi 👋, I'm Manovishnu Adepu
+# Hi 👋, I'm MANOVISHNU ADEPU
 
-### Lead Software Engineer · Microservices & Agentic AI
+### Lead Software Engineer AI · Microservices & Agentic AI
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Building+Agentic+Systems+that+Ship;Microservices+%E2%80%A2+Multi-Agent+Orchestration;End-to-End+Agentic+Pipelines;From+Prototype+to+Production)
 
@@ -40,10 +40,10 @@ I'm a **Lead Software Engineer** who builds backend systems that can reason and 
 - System design and design patterns for AI-native distributed systems
 
 ### 💬 Ask Me About
-`FastAPI` · `Django` · `Flask` · `React` · `Elasticsearch` · `Microservices` · `Agentic AI`
+`LangChain` · `LangGraph` · `ADK` · `FastAPI` · `Django` · `Flask` · `React` · `Elasticsearch` · `Microservices` · `Agentic AI`
 
 ### 📫 Let's Connect
-Drop me a line at **geekymano@gmail.com** or use one of the badges above. I'm always up for talking about agents, architecture or anything in between.
+Drop me a line at **dev.amanovishnu+github@gmail.com** or use one of the badges above. I'm always up for talking about agents, architecture or anything in between.
 
 ---
 
@@ -70,15 +70,6 @@ Drop me a line at **geekymano@gmail.com** or use one of the badges above. I'm al
 ![Tools](https://skillicons.dev/icons?i=vscode,vim,postman,anaconda,npm&theme=light)
 
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=amanovishnu&show_icons=true&locale=en&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=amanovishnu&locale=en&layout=compact&hide_border=true)
-
-![GitHub streak](https://streak-stats.demolab.com/?user=amanovishnu&hide_border=true)
 
 *⭐ Thanks for stopping by!*
 
